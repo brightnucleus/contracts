@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Enqueueable Interface.
  *
@@ -21,7 +22,6 @@ namespace BrightNucleus\Contract;
  */
 interface Enqueueable
 {
-
     /**
      * Enqueue the Enqueueable asset.
      *

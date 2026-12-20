@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Registerable Interface.
  *
@@ -21,7 +22,6 @@ namespace BrightNucleus\Contract;
  */
 interface Registerable
 {
-
     /**
      * Register the Registerable asset.
      *
